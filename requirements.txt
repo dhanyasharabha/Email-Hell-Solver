@@ -1,0 +1,10 @@
+# requirements.txt
+google-auth==2.23.0
+google-auth-oauthlib==1.1.0
+google-auth-httplib2==0.1.1
+google-api-python-client==2.100.0
+google-generativeai==0.3.0
+python-dotenv==1.0.0
+flask==3.0.0
+flask-cors==4.0.0
+schedule==1.2.0
